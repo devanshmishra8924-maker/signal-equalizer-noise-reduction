@@ -1,0 +1,6 @@
+Noisy input                    SNR =  -1.69 dB
+After notch (50/100 Hz)        SNR =  10.21 dB
+After notch + low-pass         SNR =  13.15 dB
+LMS (50+100 Hz) + low-pass     SNR =  12.37 dB
+FIR group delay (const) = 50.0 samples; IIR group delay @1 kHz = 2.04 samples
+FIR multiplications/sample = 101; IIR (order 6) = 3 biquads = 15
