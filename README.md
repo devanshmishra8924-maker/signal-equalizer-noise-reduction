@@ -2,7 +2,7 @@
 
 Signals and Systems Innovative Assessment Project, Shri Ramswaroop Memorial University
 
-**Team:** Devansh Mishra (2024101050175), Amrish Singh (2024101150175)
+**Team:** Devansh Mishra (202410101150175), Ambrish Singh (202410101150163)
 
 Removes 50/100 Hz hum and hiss from an audio signal using FFT analysis, IIR notch and
 low-pass filters, a 5-band equalizer, and an adaptive LMS noise canceller. Also compares FIR vs IIR filters.
